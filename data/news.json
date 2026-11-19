@@ -1,11 +1,155 @@
 [
   {
-    "tag": "사이버 위협 분석",
-    "title": "“일·생활 균형, 인재 역량 발휘 기반”...  AI스페라, ‘워라밸 포인트 기업’ 선정",
-    "desc": "“일·생활 균형은 인재가 장기적으로 역량을 발휘할 수 있는 기반입니다.”사이버 위협 인텔리전스 플랫폼 ‘크리미널 IP’(Criminal IP)를 운영하는 AI스페라(AI SPERA, 대표 강병탁)가 일·생활 균형 기업으로 인정받았다.",
+    "tag": "취약점 경보",
+    "title": "[자바 취약점 비상] 우리 조직도 자바 취약점? 자바4셸 탐지 도구를 써보자",
+    "desc": "자바4셸(Java4Shell)이라 불리는 보안 취약점 ‘CVE-2026-114938’이 공개되며 전 세계 기업과 기관에 비상이 걸렸다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147294",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147386",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Oracle 제품 보안 업데이트 권고",
+    "desc": "Oracle사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72315",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "에이리스, AI 기반 X-ray 스마트글라스 탐지 기술 개발 성공",
+    "desc": "인공지능(AI) 스마트글라스를 이용한 시험 부정행위와 산업기밀 유출 우려가 커지는 가운데, AI 보안검색 전문기업 에이리스(대표 김정미)가 X-ray 영상에서 스마트글라스를 자동으로 식별하는 AI 탐지 기술을 개발했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147376",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "NGINX 제품 보안 업데이트 권고",
+    "desc": "F5사는 자사 NGINX 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72314",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "라온피플, GPU 서버 없는 VLM 영상관제 ‘오딘 AI 엣지’ 출시",
+    "desc": "AI 및 머신비전 전문기업 라온피플(대표 이석중)이 별도의 고가 GPU 서버 없이 시각언어모델(VLM) 기반 영상관제를 구현할 수 있는 ‘오딘 AI 엣지’(Odin AI Edge)를 출시했다고 19일 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147385",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Oracle 제품 보안 업데이트 권고",
+    "desc": "Oracle사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72313",
+    "date": "2026-11-18"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "포티게이트 계정 500여건 쥔 해커, 접속권 팔고 악성코드 갖춰",
+    "desc": "허술한 VPN 비밀번호를 긁어모아 기업 내부망 접속 권한을 파는 해커의 활동이 드러났다. 사이더스가 찾아낸 이 공격자의 도구 모음엔 접속 자동화 도구뿐 아니라 정보 탈취 악성코드와 랜섬웨어도 들어 있었다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147377",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Citrix 제품 보안 업데이트 권고",
+    "desc": "Citrix사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72312",
+    "date": "2026-11-17"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "“영어권 기준으론 AI 안전 못 잰다”... 에임인텔리전스, ‘NeurIPS 2026’ 논문 채택",
+    "desc": "에임인텔리전스의 다국어 AI 안전성 평가 논문이 ‘NeurIPS 2026’에 채택됐다.에임인텔리전스는 연구 논문 ‘XL-SafetyBench’가 신경정보처리시스템학회(NeurIPS) 평가·데이터셋 트랙 심사를 통과했다고 19일 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147380",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Check Point 제품 보안 업데이트 권고",
+    "desc": "Check Point사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72311",
+    "date": "2026-11-17"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "개인정보위, 일본과 데이터 이전·AI 프라이버시 ‘맞손’",
+    "desc": "개인정보보호위원회(개인정보위)가 일본 개인정보보호위원회(PPC)와 데이터 이전 및 인공지능(AI) 프라이버시 협력 강화를 위해 손을 맞잡았다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147384",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "PostgreSQL 제품 보안 업데이트 권고",
+    "desc": "PostgreSQL 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72310",
+    "date": "2026-11-17"
+  },
+  {
+    "tag": "취약점 경보",
+    "title": "‘엔진엑스’서 11년 묵은 치명적 취약점 발견... AI가 90분만에 찾았다",
+    "desc": "전세계적으로 널리 사용되는 웹서버 소프트웨어인 ‘엔진엑스’(nginx)에서 11년간 살았던 치명적 취약점을 자율형 AI 보안 플랫폼 ‘진트’(Xint)가 90분만에 찾아냈다고 티오리가 19일 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147378",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "MongoDB 제품 보안 업데이트 권고",
+    "desc": "MongoDB사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72309",
+    "date": "2026-11-17"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "쿤텍, 엔비디아 ‘DGX B300’ 도입... AI 보안 고도화 자체 인프라 구축",
+    "desc": "AX·DX 융합보안 전문기업 쿤텍(대표 방혁준)이 엔비디아의 최신 AI 슈퍼컴퓨팅 시스템 ‘DGX B300’을 도입해 AI 모델 검증·공급망 보안 연구 인프라를 자체 구축한다고 19일 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147383",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Fortinet 제품 보안 업데이트 권고",
+    "desc": "Fortinet사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72308",
     "date": "2026-11-16"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "[더존비즈온 사태] 11월19일 현황... 한국전자인증 등 4곳 추가 발견",
+    "desc": "더존비즈온 침해사고로 한국전자인증 등 4곳의 피해 기업이 발생했다. 이들 기업에서도 개인정보 유출 가능성이 제기된 것이다.피해 기업 4곳은 △한국전자인증 △곡성군미래교육재단 △광주연구원 △광주여성재단 등이다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147382",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Git 제품 보안 업데이트 권고",
+    "desc": "Git 패키지에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72307",
+    "date": "2026-11-16"
+  },
+  {
+    "tag": "취약점 경보",
+    "title": "엔키화이트햇 “웹 넘어 실행환경 점검 필수”... ‘자바4셸’ 내부 점검 스크립트·분석 보고서 배포",
+    "desc": "엔키화이트햇이 자바 원격 코드 실행 취약점 진단 도구와 분석 보고서를 긴급 배포했다.엔키화이트햇은 자바(Java)의 원격 코드 실행(RCE) 취약점 ‘자바4셸’(Java4Shell·CVE-2026-114938) 존재 여부를 검사하는 ‘Java...",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147372",
+    "date": "2026-11-19"
   },
   {
     "tag": "보안 패치 권고",
@@ -14,149 +158,5 @@
     "source": "KISA 보호나라",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72306",
     "date": "2026-11-13"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "KT텔레캅, 창립 20주년 맞아 ‘AX 보안기업’ 비전 선포",
-    "desc": "KT그룹 보안전문기업 KT텔레캅(대표 서영수)이 창립 20주년을 맞아 기념행사를 개최하고, 고객의 일상을 케어하는 ‘AX(AI Transformation) 보안기업’으로의 도약 비전을 선포했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147288",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Apache 제품 보안 업데이트 권고",
-    "desc": "Apache 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72304",
-    "date": "2026-11-12"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "명지대, 국방 우주 분야 교육·연구 위해 美 ISR 업체 ‘맞손’",
-    "desc": "명지대학교 방산안보연구소가 국방 우주 분야 전문 교육과 연구를 위해 미국 국방우주·정보감시정찰(ISR) 분야 전문 기업과 힘을 합치기로 했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147292",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "WordPress 플러그인 보안 업데이트 권고",
-    "desc": "WordPress의 WPML Multilingual CMS 플러그인에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72303",
-    "date": "2026-11-12"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "엔클라우드, 삼척시 체육시설에 AI 클라우드 영상관제 서비스 구축",
-    "desc": "클라우드 전문기업 엔클라우드(대표 김원헌)가 강원특별자치도 삼척시 체육시설에 AI 기반 클라우드 영상관제 서비스를 구축하고 공공시장 확대에 나선다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147210",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Node.js 제품 보안 업데이트 권고",
-    "desc": "OpenJS 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72302",
-    "date": "2026-11-12"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "티피링크 타포, 유·무선 전원 지원 스마트 비디오 도어벨 ‘Tapo D235L’ 출시",
-    "desc": "티피링크(한국 지사장 레븐 장)의 스마트홈 브랜드 ‘타포’(Tapo)가 배터리와 유선 전원 방식을 모두 지원하는 스마트 비디오 도어벨 ‘Tapo D235L’을 국내 시장에 출시한다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147287",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Zoom 제품 보안 업데이트 권고",
-    "desc": "Zoom사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72301",
-    "date": "2026-11-12"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "일본 오사카시, 외부 업체 해킹으로 이메일 주소 100만건 유출",
-    "desc": "일본 오사카시 온라인 행정 서비스 이용자의 이메일 주소 100만건 이상이 외부 업체 해킹으로 유출됐다. 오사카시는 이 사실을 알리고 시민들에게 수상한 메일을 조심하라고 당부했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147279",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Synology 제품 보안 업데이트 권고",
-    "desc": "Synology사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72300",
-    "date": "2026-11-12"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "LG U+, 클라우드 기반 보안 플랫폼 ‘U+SASE’ 출시",
-    "desc": "LG유플러스(대표 홍범식)가 기업의 네트워크와 보안을 통합 관리할 수 있는 클라우드 기반 보안 플랫폼 ‘U+SASE’를 정식 출시했다고 16일 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147291",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "MS 11월 보안 위협에 따른 정기 보안 업데이트 권고",
-    "desc": "□ 11월 보안업데이트 개요 (총 13 종) 등급 : 긴급 (Critical) 8 종 , 중요 (Important) 5 종 발표일 : 2026.11.10.(화) 업데이트 내용",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72299",
-    "date": "2026-11-12"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "포티넷코리아 새 수장에 김종덕 지사장... “AI 보안·안전한 도입 지원”",
-    "desc": "포티넷코리아는 30년 이상 IT·보안 업계에 몸담은 김종덕 전 데이터이쿠 코리아 지사장을 신임 지사장으로 선임했다고 16일 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147293",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "React 서버 컴포넌트 보안 업데이트 권고",
-    "desc": "React의 서버 컴포넌트 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72298",
-    "date": "2026-11-12"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "SK쉴더스, 북한산국립공원 자연숲 복원 활동... 자생식물 800주 식재",
-    "desc": "SK쉴더스(대표 민기식)가 북한산국립공원사무소와 함께 자연숲 복원 활동을 진행하며 생물다양성 보전을 위한 환경경영 확대에 나섰다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147289",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Ivanti 제품 보안 업데이트 권고",
-    "desc": "Ivanti사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72297",
-    "date": "2026-11-11"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "타포 TC74, KISA·소비자원 IP 카메라 보안성 평가서 ‘양호’ 획득",
-    "desc": "티피링크(TP-Link)는 스마트홈 브랜드 타포(Tapo)의 홈카메라 ‘TC74’가 한국인터넷진흥원(KISA)과 한국소비자원의 IP카메라 보안성 종합평가에서 ‘양호’ 등급을 획득했다고 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147286",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "MongoDB 제품 보안 업데이트 권고",
-    "desc": "MongoDB사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72296",
-    "date": "2026-11-11"
   }
 ]
