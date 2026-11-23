@@ -1,11 +1,75 @@
 [
   {
-    "tag": "취약점 경보",
-    "title": "[자바 취약점 비상] 우리 조직도 자바 취약점? 자바4셸 탐지 도구를 써보자",
-    "desc": "자바4셸(Java4Shell)이라 불리는 보안 취약점 ‘CVE-2026-114938’이 공개되며 전 세계 기업과 기관에 비상이 걸렸다.",
+    "tag": "해킹·침해 위협",
+    "title": "KISIA, 1587개 중소기업에 랜섬웨어 대응 솔루션 무상 제공",
+    "desc": "한국정보보호산업협회(KISIA, 회장 김진수)가 랜섬웨어 위협에 대한 민·관·학 공동 대응 활동을 통해 1587개 중소기업에 랜섬웨어 대응 솔루션을 무상으로 제공했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147386",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147454",
+    "date": "2026-11-23"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Ascensio System 제품 보안 업데이트 권고",
+    "desc": "AscensiSystem사는 자사 ONLYOFFICE Docs(Document Server) 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72321",
+    "date": "2026-11-23"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "[한국정보공학기술사 보안을 論하다–52] AI의 민주화가 만든 새로운 보안 사각지대",
+    "desc": "생성형 AI는 질문하고 문서를 작성하는 도구를 넘어 여러 시스템과 도구를 활용해 업무를 수행하는 에이전틱 AI(Agentic AI)로 활용 범위가 더욱 확대되고 있다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147452",
+    "date": "2026-11-23"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "VMware 제품 보안 업데이트 권고",
+    "desc": "Broadcom사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72319",
+    "date": "2026-11-20"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "“AI 에이전트는 독립된 신원”...‘옥테인 온 더 로드 서울’ 성료",
+    "desc": "글로벌 아이덴티티 보안 기업 옥타(한국대표 황규언)가 급격히 확산되는AI 를 활용한 해킹 공격에 맞설 AI 에이전트 시대 보안 해법을 국내 고객들과 공유했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147451",
+    "date": "2026-11-23"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "PHP 제품 보안 업데이트 권고",
+    "desc": "The PHP Group은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72318",
     "date": "2026-11-19"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "예별손보 고객 66명 개인정보 유출... 수탁업체 해킹에 피해 확산",
+    "desc": "예별손해보험에서 과거 단체상해보험 계약 1건과 관련된 피보험자 66명의 개인정보가 유출되는 사고가 발생했다. 수탁업체 전산 시스템이 해킹 공격을 당하면서 피해가 번진 것이다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147448",
+    "date": "2026-11-23"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "F5 제품 보안 업데이트 권고",
+    "desc": "F5사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72316",
+    "date": "2026-11-19"
+  },
+  {
+    "tag": "취약점 경보",
+    "title": "“선의의 해커가 찾은 보안구멍 202개, 장애없이 조치 완료”",
+    "desc": "선의의 해커 698명이 국내 기업과 기관에서 1343건의 취약점을 신고해 이 중 202개 유효 취약점이 전수 조치됐다.국가인공지능전략위원회(위원장 대통령)과 과학기술정보통신부(부총리 겸 장관 배경훈), 국가정보원, 한국인터넷진흥원(KISA)은...",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147442",
+    "date": "2026-11-23"
   },
   {
     "tag": "보안 패치 권고",
@@ -16,12 +80,12 @@
     "date": "2026-11-19"
   },
   {
-    "tag": "해킹·침해 위협",
-    "title": "에이리스, AI 기반 X-ray 스마트글라스 탐지 기술 개발 성공",
-    "desc": "인공지능(AI) 스마트글라스를 이용한 시험 부정행위와 산업기밀 유출 우려가 커지는 가운데, AI 보안검색 전문기업 에이리스(대표 김정미)가 X-ray 영상에서 스마트글라스를 자동으로 식별하는 AI 탐지 기술을 개발했다.",
+    "tag": "취약점 경보",
+    "title": "LG유플러스, 협력사 160 곳 취약점 점검... “공급망 보안 강화”",
+    "desc": "LG유플러스(대표 홍범식)가 협력사 160곳의 보안 취약점 점검을 완료했다고 23일 밝혔다. 점검 대상을 확대해 상시 점검을 지속, 안전한 공급망 보안 체계를 구축해 나간다는 방침이다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147376",
-    "date": "2026-11-19"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147444",
+    "date": "2026-11-23"
   },
   {
     "tag": "보안 패치 권고",
@@ -33,11 +97,11 @@
   },
   {
     "tag": "보안 기술 동향",
-    "title": "라온피플, GPU 서버 없는 VLM 영상관제 ‘오딘 AI 엣지’ 출시",
-    "desc": "AI 및 머신비전 전문기업 라온피플(대표 이석중)이 별도의 고가 GPU 서버 없이 시각언어모델(VLM) 기반 영상관제를 구현할 수 있는 ‘오딘 AI 엣지’(Odin AI Edge)를 출시했다고 19일 밝혔다.",
+    "title": "AI 비서가 대화창 훔쳐본다... 시그널, 아이폰·안드로이드서 스크린샷 막아",
+    "desc": "암호화 메신저 시그널이 휴대폰 운영체제에 들어온 AI 에이전트가 대화 내용을 읽어 가지 못하도록 앱 화면 캡처를 막기 시작했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147385",
-    "date": "2026-11-19"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147432",
+    "date": "2026-11-23"
   },
   {
     "tag": "보안 패치 권고",
@@ -49,11 +113,11 @@
   },
   {
     "tag": "해킹·침해 위협",
-    "title": "포티게이트 계정 500여건 쥔 해커, 접속권 팔고 악성코드 갖춰",
-    "desc": "허술한 VPN 비밀번호를 긁어모아 기업 내부망 접속 권한을 파는 해커의 활동이 드러났다. 사이더스가 찾아낸 이 공격자의 도구 모음엔 접속 자동화 도구뿐 아니라 정보 탈취 악성코드와 랜섬웨어도 들어 있었다.",
+    "title": "[더존비즈온 사태] 11월23일 현황... 제네시스랩·인천공항시설관리 등 2곳 추가",
+    "desc": "더존비즈온 침해사고로 제네시스랩, 인천공항시설관리 등 2곳에서도 개인정보 유출 가능성이 나왔다. 이로써 더존비즈온 해킹으로 인해 개인정보 유출 가능성이 제기된 곳은 총 48곳에 달한다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147377",
-    "date": "2026-11-19"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147443",
+    "date": "2026-11-23"
   },
   {
     "tag": "보안 패치 권고",
@@ -65,11 +129,11 @@
   },
   {
     "tag": "보안 기술 동향",
-    "title": "“영어권 기준으론 AI 안전 못 잰다”... 에임인텔리전스, ‘NeurIPS 2026’ 논문 채택",
-    "desc": "에임인텔리전스의 다국어 AI 안전성 평가 논문이 ‘NeurIPS 2026’에 채택됐다.에임인텔리전스는 연구 논문 ‘XL-SafetyBench’가 신경정보처리시스템학회(NeurIPS) 평가·데이터셋 트랙 심사를 통과했다고 19일 밝혔다.",
+    "title": "기술개발에 개인정보 활용하려면 안전장치 마련해야... 개인정보위, ‘개보법’ 개정안 입법예고",
+    "desc": "개인정보보호위원회(위원장 송경희)가 인공지능(AI) 개발 등 기술 개발을 목적으로 개인정보를 활용할 때 필요한 안전장치 및 위험요인평가 기준을 마련했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147380",
-    "date": "2026-11-19"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147440",
+    "date": "2026-11-23"
   },
   {
     "tag": "보안 패치 권고",
@@ -80,12 +144,12 @@
     "date": "2026-11-17"
   },
   {
-    "tag": "보안 기술 동향",
-    "title": "개인정보위, 일본과 데이터 이전·AI 프라이버시 ‘맞손’",
-    "desc": "개인정보보호위원회(개인정보위)가 일본 개인정보보호위원회(PPC)와 데이터 이전 및 인공지능(AI) 프라이버시 협력 강화를 위해 손을 맞잡았다.",
+    "tag": "해킹·침해 위협",
+    "title": "삼성증권 고객 개인정보 8241건 유출... ‘고객의소리’ 서비스 노린 해킹",
+    "desc": "삼성증권에서 해킹으로 고객 개인정보 8000여건이 유출되는 사고가 발생했다. 삼성증권은 23일 공지사항을 통해 “21일 오후 외부 비인가자가 비정상적인 방법을 통해 홈페이지 내 고객의소리(VOC) 접수 서비스에 접근했으며, VOC 시스템에 업...",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147384",
-    "date": "2026-11-19"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147441",
+    "date": "2026-11-23"
   },
   {
     "tag": "보안 패치 권고",
@@ -94,69 +158,5 @@
     "source": "KISA 보호나라",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72310",
     "date": "2026-11-17"
-  },
-  {
-    "tag": "취약점 경보",
-    "title": "‘엔진엑스’서 11년 묵은 치명적 취약점 발견... AI가 90분만에 찾았다",
-    "desc": "전세계적으로 널리 사용되는 웹서버 소프트웨어인 ‘엔진엑스’(nginx)에서 11년간 살았던 치명적 취약점을 자율형 AI 보안 플랫폼 ‘진트’(Xint)가 90분만에 찾아냈다고 티오리가 19일 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147378",
-    "date": "2026-11-19"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "MongoDB 제품 보안 업데이트 권고",
-    "desc": "MongoDB사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72309",
-    "date": "2026-11-17"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "쿤텍, 엔비디아 ‘DGX B300’ 도입... AI 보안 고도화 자체 인프라 구축",
-    "desc": "AX·DX 융합보안 전문기업 쿤텍(대표 방혁준)이 엔비디아의 최신 AI 슈퍼컴퓨팅 시스템 ‘DGX B300’을 도입해 AI 모델 검증·공급망 보안 연구 인프라를 자체 구축한다고 19일 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147383",
-    "date": "2026-11-19"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Fortinet 제품 보안 업데이트 권고",
-    "desc": "Fortinet사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72308",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "[더존비즈온 사태] 11월19일 현황... 한국전자인증 등 4곳 추가 발견",
-    "desc": "더존비즈온 침해사고로 한국전자인증 등 4곳의 피해 기업이 발생했다. 이들 기업에서도 개인정보 유출 가능성이 제기된 것이다.피해 기업 4곳은 △한국전자인증 △곡성군미래교육재단 △광주연구원 △광주여성재단 등이다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147382",
-    "date": "2026-11-19"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Git 제품 보안 업데이트 권고",
-    "desc": "Git 패키지에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72307",
-    "date": "2026-11-16"
-  },
-  {
-    "tag": "취약점 경보",
-    "title": "엔키화이트햇 “웹 넘어 실행환경 점검 필수”... ‘자바4셸’ 내부 점검 스크립트·분석 보고서 배포",
-    "desc": "엔키화이트햇이 자바 원격 코드 실행 취약점 진단 도구와 분석 보고서를 긴급 배포했다.엔키화이트햇은 자바(Java)의 원격 코드 실행(RCE) 취약점 ‘자바4셸’(Java4Shell·CVE-2026-114938) 존재 여부를 검사하는 ‘Java...",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147372",
-    "date": "2026-11-19"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Vates 제품 보안 업데이트 권고",
-    "desc": "Vates사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72306",
-    "date": "2026-11-13"
   }
 ]
