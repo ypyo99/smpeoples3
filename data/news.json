@@ -1,11 +1,123 @@
 [
   {
     "tag": "해킹·침해 위협",
-    "title": "KISIA, 1587개 중소기업에 랜섬웨어 대응 솔루션 무상 제공",
-    "desc": "한국정보보호산업협회(KISIA, 회장 김진수)가 랜섬웨어 위협에 대한 민·관·학 공동 대응 활동을 통해 1587개 중소기업에 랜섬웨어 대응 솔루션을 무상으로 제공했다.",
+    "title": "개인정보 유출 뒤 번지는 2차 피싱 위협... ‘디지털 보호’ 필요한 이유",
+    "desc": "최근 금융권 연쇄 침해사고와 더존비즈온·다우기술 등 기업용 소프트웨어(SW) 공급망 해킹이 잇따르며 2차 피해 우려가 커졌다. 이에 따라 기업 보안망 바깥에서 벌어지는 사칭과 유출 데이터 악용을 찾아 제거하는 ‘디지털 위험 보호’(DRP: D...",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147454",
-    "date": "2026-11-23"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147541",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Linux 제품 보안 업데이트 권고",
+    "desc": "Linux 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72330",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "사이버 위협 분석",
+    "title": "자금세탁 감시 기관도 뚫렸다... 미국 FinCEN, 무단 접근에 시스템 일부 오프라인",
+    "desc": "미국 재무부 산하 금융범죄단속네트워크(FinCEN)가 외부 무단 접근을 받아 일부 시스템을 오프라인으로 돌렸다. 은행들이 의심거래를 신고하는 창구 역할을 하는 기관이어서 어떤 정보에 손이 닿았는지가 관심사다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147545",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Drupal 제품 보안 업데이트 권고",
+    "desc": "Drupal사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72329",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "이름·주소에 납부 내역까지... 캐나다 통신사 벨, 해킹으로 고객 정보 노출",
+    "desc": "캐나다 통신사 벨(Bell)의 내부 시스템이 해킹돼 고객 이름과 주소, 계정 번호, 마지막 납부 내역이 노출됐을 수 있다. 벨은 최근 고객들에게 이메일로 이를 알렸다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147473",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "VMware 제품 보안 업데이트 권고",
+    "desc": "Broadcom사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72328",
+    "date": "2026-11-25"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "반도체 장비 업체 ‘팸텍’ 랜섬웨어 당했다... 개인정보 유출 가능성 제기",
+    "desc": "카메라모듈(CCM) 및 반도체 공정 자동화 장비 전문 코스닥 상장사 ‘팸텍’에서 랜섬웨어 공격으로 인한 주주 및 임직원의 개인정보 유출 가능성이 제기됐다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147577",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "HPE 제품 보안 업데이트 권고",
+    "desc": "HPE사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72327",
+    "date": "2026-11-25"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "공주시, 제민천에 CCTV 38대 설치 및 원격 출입통제 시스템 구축",
+    "desc": "충남 공주시(시장 최원철)가 집중호우와 태풍으로 인한 하천 범람 및 시민 고립 사고를 예방하기 위해 제민천에 재난대응 시스템을 구축했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147576",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Splunk 제품 보안 업데이트 권고",
+    "desc": "Splunk사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72326",
+    "date": "2026-11-24"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "안양시, AI 기반 스마트도시 고도화 및 통합관제 역량 강화",
+    "desc": "경기 안양시(시장 최대호)가 스마트도시통합센터를 중심으로 안전·교통·재난 등 도시 행정 전반에 인공지능(AI) 기술 적용을 확대하고 있다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147575",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "ConnectWise 제품 보안 업데이트 권고",
+    "desc": "ConnectWise사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72325",
+    "date": "2026-11-24"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "국토부 산하 공간정보산업진흥원 개인정보 유출 가능성",
+    "desc": "국토교통부 산하 공공기관 공간정보산업진흥원에서도 해킹 공격으로 인한 개인정보 유출 가능성이 제기됐다. 공간정보산업진흥원은 25일 공지사항을 내고 “24일 비인가된 접근으로 개인정보 유출 의심 정황을 확인했다”며 “실제 유출 여부 및 항목은 관...",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147573",
+    "date": "2026-11-26"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "BeyondTrust 제품 보안 업데이트 권고",
+    "desc": "BeyondTrust사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72324",
+    "date": "2026-11-24"
+  },
+  {
+    "tag": "사이버 위협 분석",
+    "title": "버려 둔 접속 키도 몇 분 만에 찾는다... 영국 NCSC, AI 에이전트 공격 늘자 약점 점검 촉구",
+    "desc": "영국 국가사이버보안센터(NCSC)가 9월 이후 AI 에이전트를 동원한 사이버 공격이 눈에 띄게 늘었다며, 새로운 무기가 아니라 오래 방치된 약점이 문제라고 경고했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147505",
+    "date": "2026-11-26"
   },
   {
     "tag": "보안 패치 권고",
@@ -16,12 +128,12 @@
     "date": "2026-11-23"
   },
   {
-    "tag": "보안 기술 동향",
-    "title": "[한국정보공학기술사 보안을 論하다–52] AI의 민주화가 만든 새로운 보안 사각지대",
-    "desc": "생성형 AI는 질문하고 문서를 작성하는 도구를 넘어 여러 시스템과 도구를 활용해 업무를 수행하는 에이전틱 AI(Agentic AI)로 활용 범위가 더욱 확대되고 있다.",
+    "tag": "사이버 위협 분석",
+    "title": "2026년 12월, 보안업계가 찾는 인재는 누구?",
+    "desc": "12월은 한 해를 결산하고 다가오는 새해 조직 구성을 매듭짓는 시기다. AI 기반 보안 기술 확산과 사이버 위협 고도화에 발맞춰 물리·정보보안 업계 전반에서 R&D, 솔루션 기획, 영업 등 핵심 직군의 전문 인력 확보 경쟁이 한층 치열해지고 있다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147452",
-    "date": "2026-11-23"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147520",
+    "date": "2026-11-26"
   },
   {
     "tag": "보안 패치 권고",
@@ -32,12 +144,12 @@
     "date": "2026-11-20"
   },
   {
-    "tag": "해킹·침해 위협",
-    "title": "“AI 에이전트는 독립된 신원”...‘옥테인 온 더 로드 서울’ 성료",
-    "desc": "글로벌 아이덴티티 보안 기업 옥타(한국대표 황규언)가 급격히 확산되는AI 를 활용한 해킹 공격에 맞설 AI 에이전트 시대 보안 해법을 국내 고객들과 공유했다.",
+    "tag": "사이버 위협 분석",
+    "title": "[배종찬의 보안 빅데이터] 기업 비밀 숭숭 새어 나가는 ‘섀도 AI’ 공포",
+    "desc": "최근 기업 현장에서 통제받지 않은 인공지능 활용이 빠르게 확산하면서, ‘섀도 AI’는 단순한 업무 관행의 문제를 넘어 기업의 존립과 신뢰를 위협하는 중대한 보안 리스크로 부상하고 있다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147451",
-    "date": "2026-11-23"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147571",
+    "date": "2026-11-26"
   },
   {
     "tag": "보안 패치 권고",
@@ -46,117 +158,5 @@
     "source": "KISA 보호나라",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72318",
     "date": "2026-11-19"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "예별손보 고객 66명 개인정보 유출... 수탁업체 해킹에 피해 확산",
-    "desc": "예별손해보험에서 과거 단체상해보험 계약 1건과 관련된 피보험자 66명의 개인정보가 유출되는 사고가 발생했다. 수탁업체 전산 시스템이 해킹 공격을 당하면서 피해가 번진 것이다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147448",
-    "date": "2026-11-23"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "F5 제품 보안 업데이트 권고",
-    "desc": "F5사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72316",
-    "date": "2026-11-19"
-  },
-  {
-    "tag": "취약점 경보",
-    "title": "“선의의 해커가 찾은 보안구멍 202개, 장애없이 조치 완료”",
-    "desc": "선의의 해커 698명이 국내 기업과 기관에서 1343건의 취약점을 신고해 이 중 202개 유효 취약점이 전수 조치됐다.국가인공지능전략위원회(위원장 대통령)과 과학기술정보통신부(부총리 겸 장관 배경훈), 국가정보원, 한국인터넷진흥원(KISA)은...",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147442",
-    "date": "2026-11-23"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Oracle 제품 보안 업데이트 권고",
-    "desc": "Oracle사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72315",
-    "date": "2026-11-19"
-  },
-  {
-    "tag": "취약점 경보",
-    "title": "LG유플러스, 협력사 160 곳 취약점 점검... “공급망 보안 강화”",
-    "desc": "LG유플러스(대표 홍범식)가 협력사 160곳의 보안 취약점 점검을 완료했다고 23일 밝혔다. 점검 대상을 확대해 상시 점검을 지속, 안전한 공급망 보안 체계를 구축해 나간다는 방침이다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147444",
-    "date": "2026-11-23"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "NGINX 제품 보안 업데이트 권고",
-    "desc": "F5사는 자사 NGINX 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72314",
-    "date": "2026-11-19"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "AI 비서가 대화창 훔쳐본다... 시그널, 아이폰·안드로이드서 스크린샷 막아",
-    "desc": "암호화 메신저 시그널이 휴대폰 운영체제에 들어온 AI 에이전트가 대화 내용을 읽어 가지 못하도록 앱 화면 캡처를 막기 시작했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147432",
-    "date": "2026-11-23"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Oracle 제품 보안 업데이트 권고",
-    "desc": "Oracle사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72313",
-    "date": "2026-11-18"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "[더존비즈온 사태] 11월23일 현황... 제네시스랩·인천공항시설관리 등 2곳 추가",
-    "desc": "더존비즈온 침해사고로 제네시스랩, 인천공항시설관리 등 2곳에서도 개인정보 유출 가능성이 나왔다. 이로써 더존비즈온 해킹으로 인해 개인정보 유출 가능성이 제기된 곳은 총 48곳에 달한다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147443",
-    "date": "2026-11-23"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Citrix 제품 보안 업데이트 권고",
-    "desc": "Citrix사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72312",
-    "date": "2026-11-17"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "기술개발에 개인정보 활용하려면 안전장치 마련해야... 개인정보위, ‘개보법’ 개정안 입법예고",
-    "desc": "개인정보보호위원회(위원장 송경희)가 인공지능(AI) 개발 등 기술 개발을 목적으로 개인정보를 활용할 때 필요한 안전장치 및 위험요인평가 기준을 마련했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147440",
-    "date": "2026-11-23"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Check Point 제품 보안 업데이트 권고",
-    "desc": "Check Point사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72311",
-    "date": "2026-11-17"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "삼성증권 고객 개인정보 8241건 유출... ‘고객의소리’ 서비스 노린 해킹",
-    "desc": "삼성증권에서 해킹으로 고객 개인정보 8000여건이 유출되는 사고가 발생했다. 삼성증권은 23일 공지사항을 통해 “21일 오후 외부 비인가자가 비정상적인 방법을 통해 홈페이지 내 고객의소리(VOC) 접수 서비스에 접근했으며, VOC 시스템에 업...",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147441",
-    "date": "2026-11-23"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "PostgreSQL 제품 보안 업데이트 권고",
-    "desc": "PostgreSQL 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72310",
-    "date": "2026-11-17"
   }
 ]
