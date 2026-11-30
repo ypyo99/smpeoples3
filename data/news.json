@@ -1,11 +1,43 @@
 [
   {
-    "tag": "해킹·침해 위협",
-    "title": "개인정보 유출 뒤 번지는 2차 피싱 위협... ‘디지털 보호’ 필요한 이유",
-    "desc": "최근 금융권 연쇄 침해사고와 더존비즈온·다우기술 등 기업용 소프트웨어(SW) 공급망 해킹이 잇따르며 2차 피해 우려가 커졌다. 이에 따라 기업 보안망 바깥에서 벌어지는 사칭과 유출 데이터 악용을 찾아 제거하는 ‘디지털 위험 보호’(DRP: D...",
+    "tag": "보안 이슈",
+    "title": "정보보호 공시 확대 1달 앞… 보안업계 “컨설팅 수요 늘었다”",
+    "desc": "정보보호 공시 의무 대상 확대 시행이 한 달 앞으로 다가온 가운데, 보안업계에서는 늘어난 컨설팅 수요에 대응하기 위한 각양각색의 방안을 내놓고 있다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147541",
-    "date": "2026-11-26"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147612",
+    "date": "2026-11-30"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Palo Alto Networks 제품 보안 업데이트 권고",
+    "desc": "PalAltNetworks사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72332",
+    "date": "2026-11-27"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "한국첨단안전산업협회, 울산 지·산·학·연과 첨단안전기술 실증·사업화 협력",
+    "desc": "한국첨단안전산업협회(회장 이성진)는 지난 26일 울산전시컨벤션센터(UECO)에서 열린 ‘세이프 커넥트 2026(Safe-Connect 2026), 울산 지·산·학·연 재난안전 협력 플랫폼’에 참여해 첨단안전기술의 현장 실증과 사업화를 위한 업무협약을 체결했다고 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147637",
+    "date": "2026-11-30"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Synology 제품 보안 업데이트 권고",
+    "desc": "Synology사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72331",
+    "date": "2026-11-27"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "로그인 서버 닫고 인증 토큰 전부 초기화... 룬스케이프 개발사 자겍스, 무단 접근 확인",
+    "desc": "온라인 게임 룬스케이프와 올드스쿨 룬스케이프를 운영하는 게임사 자겍스(Jagex)가 시스템 일부에 외부인이 무단으로 접근한 사실을 확인하고 로그인 서버를 한때 닫았다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147624",
+    "date": "2026-11-30"
   },
   {
     "tag": "보안 패치 권고",
@@ -16,12 +48,12 @@
     "date": "2026-11-26"
   },
   {
-    "tag": "사이버 위협 분석",
-    "title": "자금세탁 감시 기관도 뚫렸다... 미국 FinCEN, 무단 접근에 시스템 일부 오프라인",
-    "desc": "미국 재무부 산하 금융범죄단속네트워크(FinCEN)가 외부 무단 접근을 받아 일부 시스템을 오프라인으로 돌렸다. 은행들이 의심거래를 신고하는 창구 역할을 하는 기관이어서 어떤 정보에 손이 닿았는지가 관심사다.",
+    "tag": "보안 기술 동향",
+    "title": "국토부, AI·스마트도시 혁신인재 육성사업 참여대학 4곳 선정",
+    "desc": "국토교통부(장관 홍지선)가 미래 스마트도시 산업을 이끌 전문인력 양성을 위해 ‘AI·스마트도시 혁신인재 육성사업’ 참여대학 4곳을 선정하고 본격적인 사업 추진에 나선다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147545",
-    "date": "2026-11-26"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147634",
+    "date": "2026-11-30"
   },
   {
     "tag": "보안 패치 권고",
@@ -33,11 +65,11 @@
   },
   {
     "tag": "해킹·침해 위협",
-    "title": "이름·주소에 납부 내역까지... 캐나다 통신사 벨, 해킹으로 고객 정보 노출",
-    "desc": "캐나다 통신사 벨(Bell)의 내부 시스템이 해킹돼 고객 이름과 주소, 계정 번호, 마지막 납부 내역이 노출됐을 수 있다. 벨은 최근 고객들에게 이메일로 이를 알렸다.",
+    "title": "온라인 사진 인화 브랜드 ‘퍼블로그’서 개인정보 유출 사고",
+    "desc": "온라인 포토북·사진 인화 전문 브랜드 퍼블로그에서 고객 개인정보가 유출되는 사고가 발생했다. 퍼블로그는 30일 공지사항을 통해 “26일 외부 공격자의 불법적인 접근으로 고객 개인정보가 유출된 정황을 확인했다”며 “9일~10일 사이 외부 공격자...",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147473",
-    "date": "2026-11-26"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147635",
+    "date": "2026-11-30"
   },
   {
     "tag": "보안 패치 권고",
@@ -48,12 +80,12 @@
     "date": "2026-11-25"
   },
   {
-    "tag": "해킹·침해 위협",
-    "title": "반도체 장비 업체 ‘팸텍’ 랜섬웨어 당했다... 개인정보 유출 가능성 제기",
-    "desc": "카메라모듈(CCM) 및 반도체 공정 자동화 장비 전문 코스닥 상장사 ‘팸텍’에서 랜섬웨어 공격으로 인한 주주 및 임직원의 개인정보 유출 가능성이 제기됐다.",
+    "tag": "보안 이슈",
+    "title": "강북구, 시설물 625개소에 사물주소판 설치로 긴급 대응체계 강화",
+    "desc": "서울 강북구(구청장 정창수)는 긴급상황 발생 시 시설물의 위치를 신속하게 파악할 수 있도록 관내 시설물 470개소에 사물주소판을 추가 설치했다고 밝혔다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147577",
-    "date": "2026-11-26"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147633",
+    "date": "2026-11-30"
   },
   {
     "tag": "보안 패치 권고",
@@ -64,12 +96,12 @@
     "date": "2026-11-25"
   },
   {
-    "tag": "보안 이슈",
-    "title": "공주시, 제민천에 CCTV 38대 설치 및 원격 출입통제 시스템 구축",
-    "desc": "충남 공주시(시장 최원철)가 집중호우와 태풍으로 인한 하천 범람 및 시민 고립 사고를 예방하기 위해 제민천에 재난대응 시스템을 구축했다.",
+    "tag": "사이버 위협 분석",
+    "title": "KISA 이관 후 첫 BoB 컨퍼런스 성료... “교육·동문 지원 강화”",
+    "desc": "AI가 공격과 방어의 문법을 바꾸는 시대, 현업 보안 인재들이 실전 연구와 고민을 나누기 위해 한자리에 모였다.차세대 보안리더 양성(BoB) 총동문회가 주관한 ‘2026 제12회 BoB 정보보안 컨퍼런스’(BISC 2026)가 지난 28일 서...",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147576",
-    "date": "2026-11-26"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147631",
+    "date": "2026-11-30"
   },
   {
     "tag": "보안 패치 권고",
@@ -80,12 +112,12 @@
     "date": "2026-11-24"
   },
   {
-    "tag": "보안 기술 동향",
-    "title": "안양시, AI 기반 스마트도시 고도화 및 통합관제 역량 강화",
-    "desc": "경기 안양시(시장 최대호)가 스마트도시통합센터를 중심으로 안전·교통·재난 등 도시 행정 전반에 인공지능(AI) 기술 적용을 확대하고 있다.",
+    "tag": "해킹·침해 위협",
+    "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
+    "desc": "KT스카이라이프에서 외부 해킹으로 인한 일부 고객 개인정보가 유출된 것으로 확인됐다. 회사 측은 현재 정확한 유출 규모 및 사고 경위에 대해서는 조사중이라는 입장이다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147575",
-    "date": "2026-11-26"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147628",
+    "date": "2026-11-30"
   },
   {
     "tag": "보안 패치 권고",
@@ -96,12 +128,12 @@
     "date": "2026-11-24"
   },
   {
-    "tag": "해킹·침해 위협",
-    "title": "국토부 산하 공간정보산업진흥원 개인정보 유출 가능성",
-    "desc": "국토교통부 산하 공공기관 공간정보산업진흥원에서도 해킹 공격으로 인한 개인정보 유출 가능성이 제기됐다. 공간정보산업진흥원은 25일 공지사항을 내고 “24일 비인가된 접근으로 개인정보 유출 의심 정황을 확인했다”며 “실제 유출 여부 및 항목은 관...",
+    "tag": "보안 기술 동향",
+    "title": "세이퍼존, 발송 후 추적·회수하는 ‘보안메일’ 기능 선보여",
+    "desc": "세이퍼존이 발송 후에도 외부 메일을 통제하는 ‘보안메일’ 기능을 선보였다.세이퍼존은 외부 DRM 방식의 이번 기능을 외부 발송 메일 승인·감사 시스템(Email DLP)에 탑재했다고 30일 밝혔다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147573",
-    "date": "2026-11-26"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147630",
+    "date": "2026-11-30"
   },
   {
     "tag": "보안 패치 권고",
@@ -112,12 +144,12 @@
     "date": "2026-11-24"
   },
   {
-    "tag": "사이버 위협 분석",
-    "title": "버려 둔 접속 키도 몇 분 만에 찾는다... 영국 NCSC, AI 에이전트 공격 늘자 약점 점검 촉구",
-    "desc": "영국 국가사이버보안센터(NCSC)가 9월 이후 AI 에이전트를 동원한 사이버 공격이 눈에 띄게 늘었다며, 새로운 무기가 아니라 오래 방치된 약점이 문제라고 경고했다.",
+    "tag": "보안 이슈",
+    "title": "KISA, 불법스팸 방지 정보통신망법 안내서 8차 개정본 발간",
+    "desc": "한국인터넷진흥원(KISA)이 ‘불법스팸 방지를 위한 정보통신망법 안내서’ 제8차 개정본을 30일 발간했다.이번 개정은 지난 10월 1일 시행된 개정 정보통신망법을 배경으로 방송미디어통신위원회와 함께 추진했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147505",
-    "date": "2026-11-26"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147626",
+    "date": "2026-11-30"
   },
   {
     "tag": "보안 패치 권고",
@@ -126,37 +158,5 @@
     "source": "KISA 보호나라",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72321",
     "date": "2026-11-23"
-  },
-  {
-    "tag": "사이버 위협 분석",
-    "title": "2026년 12월, 보안업계가 찾는 인재는 누구?",
-    "desc": "12월은 한 해를 결산하고 다가오는 새해 조직 구성을 매듭짓는 시기다. AI 기반 보안 기술 확산과 사이버 위협 고도화에 발맞춰 물리·정보보안 업계 전반에서 R&D, 솔루션 기획, 영업 등 핵심 직군의 전문 인력 확보 경쟁이 한층 치열해지고 있다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147520",
-    "date": "2026-11-26"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "VMware 제품 보안 업데이트 권고",
-    "desc": "Broadcom사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72319",
-    "date": "2026-11-20"
-  },
-  {
-    "tag": "사이버 위협 분석",
-    "title": "[배종찬의 보안 빅데이터] 기업 비밀 숭숭 새어 나가는 ‘섀도 AI’ 공포",
-    "desc": "최근 기업 현장에서 통제받지 않은 인공지능 활용이 빠르게 확산하면서, ‘섀도 AI’는 단순한 업무 관행의 문제를 넘어 기업의 존립과 신뢰를 위협하는 중대한 보안 리스크로 부상하고 있다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147571",
-    "date": "2026-11-26"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "PHP 제품 보안 업데이트 권고",
-    "desc": "The PHP Group은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72318",
-    "date": "2026-11-19"
   }
 ]
