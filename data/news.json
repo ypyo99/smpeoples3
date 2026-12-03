@@ -1,11 +1,155 @@
 [
   {
-    "tag": "보안 이슈",
-    "title": "정보보호 공시 확대 1달 앞… 보안업계 “컨설팅 수요 늘었다”",
-    "desc": "정보보호 공시 의무 대상 확대 시행이 한 달 앞으로 다가온 가운데, 보안업계에서는 늘어난 컨설팅 수요에 대응하기 위한 각양각색의 방안을 내놓고 있다.",
+    "tag": "해킹·침해 위협",
+    "title": "계정 하나 뚫린 ‘솔트웨어’… 고객사 AWS 키 유출 가능성",
+    "desc": "공공기관·대학·기업의 클라우드를 운영하는 관리사업자(MSP) 솔트웨어에서 외부 해킹으로 내부 시스템이 침해됐다. 회사는 고객사 아마존웹서비스(AWS) 연동 키(액세스 키) 유출 가능성을 가정해 긴급 점검을 요청했으나, 실제 피해 확산 여부는 확인되지 않았다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147612",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147772",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Spring 제품 보안 업데이트 권고",
+    "desc": "VMware사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고&nbsp;",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "“우리만 안전해선 부족” 네이버, 중소 파트너·수탁사 보안 챙긴다",
+    "desc": "개인정보 처리 위탁이 경영관리와 클라우드 전반으로 넓어지면서, 기업 담장 밖 파트너사와 수탁사 보안까지 챙겨야 한다는 현장 해법이 제시됐다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147770",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "OpenSSL 제품 보안 업데이트 권고",
+    "desc": "OpenSSL 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
+    "date": "2026-12-02"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "개인정보위, 내년 예산 1099억원 확정... 사상 첫 ‘1천억대’",
+    "desc": "개인정보보호위원회가 내년도 예산을 올해보다 370억원(50.7%) 늘린 1099억원으로 확정했다고 3일 밝혔다. 국회 본회의 심사를 거치며 정부안보다 103억원이 추가 증액됐으며, 출범 이후 예산이 1000억원을 돌파한 것은 이번이 처음이다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147768",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "HPE 제품 보안 업데이트 권고",
+    "desc": "HPE사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
+    "date": "2026-12-02"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "“AI가 암호체계 깨는 시대”... 양자내성 체계 전환 머리 맞댄 산학연 전문가들",
+    "desc": "내년 정보보호 관련 정부 연구개발 과제 중 양자내성암호(PQC) 체계 전환 관련 과제가 12개 신규 추진된다. 민간 부문을 위한 양자내성암호 전환 가이드라인이 올해 발표된다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147766",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Linux 제품 보안 업데이트 권고",
+    "desc": "리눅스 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
+    "date": "2026-12-02"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "“제목 같아도 내용 다르면 등급 상향”... 국정원, ‘N2SF 등급분류 참조 가이드’ 1월 배포",
+    "desc": "같은 업무명이나 파일명의 문서라도 실제 담긴 정보의 성격과 비공개 사안에 따라 보안 등급이 달라질 수 있다. ‘공개’(O) 등급으로 분류하더라도 개인정보가 포함된 데이터는 관련 법령에 따른 가명·익명 처리 요건을 충족해야 외부 제공이 가능하다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147765",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Jenkins 제품 보안 업데이트 권고",
+    "desc": "Jenkins 플러그인에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
+    "date": "2026-12-01"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
+    "desc": "미국 국가안보국(NSA)이 2일(현지시각) 국가안보시스템(NSS)을 운영하거나 납품하는 기관·업체에 양자내성암호(PQC)로 옮기는 작업을 즉시 서두르라고 권고했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147740",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Apache 제품 보안 업데이트 권고",
+    "desc": "Apache 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
+    "date": "2026-12-01"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "AI·양자컴퓨팅 시대 온다... ‘해결책’ PQC·제로트러스트 대응 전략은?",
+    "desc": "정보보안 전문기업 케이사인, 우티마코, SK쉴더스 등이 한 데 모여 양자컴퓨팅, 제로트러스트(Zero Trust), 에이전틱 AI 등 향후 마주할 기업 보안 과제에 대한 폭넓은 논의를 진행했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147763",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "WordPress 플러그인 보안 업데이트 권고",
+    "desc": "WordPress의 WP Rocket 플러그인 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
+    "date": "2026-12-01"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출",
+    "desc": "국내 청첩장 전문기업 바른손카드에서 또다시 개인정보 유출 사고가 발생했다. 신랑과 신부는 물론 양가 혼주의 이름과 연락처, 축의금 계좌번호, 결혼식 일정 및 사진 등이 외부로 유출됐다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147761",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Vite 제품 보안 업데이트 권고",
+    "desc": "Vite 개발팀은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
+    "date": "2026-12-01"
+  },
+  {
+    "tag": "취약점 경보",
+    "title": "로그인 없이 SSH로 관리자 권한 탈취... HPE, 네트워크 관리 플랫폼 결함 13건 패치",
+    "desc": "휴렛팩커드엔터프라이즈(HPE)가 네트워크 관리 솔루션 HPE 네트워킹 센트럴 온프레미스의 보안 결함 13건을 고쳤다고 밝혔다. 2.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147742",
+    "date": "2026-12-03"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "SolarWinds 제품 보안 업데이트 권고",
+    "desc": "SolarWinds사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
     "date": "2026-11-30"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "크랜베리, 국민대와 기술 제휴로 AI 음원분석 장치에 양자보안 접목",
+    "desc": "사운드 AI 전문기업 크랜베리(대표 이은혜)는 지난 12월 1일 국민대학교 이옥연 교수(정보보안연구소장) 연구팀과 AI 음원분석 장치에 양자보안 기술을 적용하기 위한 전략적 업무협약(MOU)을 체결했다고 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147759",
+    "date": "2026-12-03"
   },
   {
     "tag": "보안 패치 권고",
@@ -14,149 +158,5 @@
     "source": "KISA 보호나라",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72332",
     "date": "2026-11-27"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "한국첨단안전산업협회, 울산 지·산·학·연과 첨단안전기술 실증·사업화 협력",
-    "desc": "한국첨단안전산업협회(회장 이성진)는 지난 26일 울산전시컨벤션센터(UECO)에서 열린 ‘세이프 커넥트 2026(Safe-Connect 2026), 울산 지·산·학·연 재난안전 협력 플랫폼’에 참여해 첨단안전기술의 현장 실증과 사업화를 위한 업무협약을 체결했다고 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147637",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Synology 제품 보안 업데이트 권고",
-    "desc": "Synology사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72331",
-    "date": "2026-11-27"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "로그인 서버 닫고 인증 토큰 전부 초기화... 룬스케이프 개발사 자겍스, 무단 접근 확인",
-    "desc": "온라인 게임 룬스케이프와 올드스쿨 룬스케이프를 운영하는 게임사 자겍스(Jagex)가 시스템 일부에 외부인이 무단으로 접근한 사실을 확인하고 로그인 서버를 한때 닫았다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147624",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Linux 제품 보안 업데이트 권고",
-    "desc": "Linux 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72330",
-    "date": "2026-11-26"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "국토부, AI·스마트도시 혁신인재 육성사업 참여대학 4곳 선정",
-    "desc": "국토교통부(장관 홍지선)가 미래 스마트도시 산업을 이끌 전문인력 양성을 위해 ‘AI·스마트도시 혁신인재 육성사업’ 참여대학 4곳을 선정하고 본격적인 사업 추진에 나선다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147634",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Drupal 제품 보안 업데이트 권고",
-    "desc": "Drupal사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72329",
-    "date": "2026-11-26"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "온라인 사진 인화 브랜드 ‘퍼블로그’서 개인정보 유출 사고",
-    "desc": "온라인 포토북·사진 인화 전문 브랜드 퍼블로그에서 고객 개인정보가 유출되는 사고가 발생했다. 퍼블로그는 30일 공지사항을 통해 “26일 외부 공격자의 불법적인 접근으로 고객 개인정보가 유출된 정황을 확인했다”며 “9일~10일 사이 외부 공격자...",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147635",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "VMware 제품 보안 업데이트 권고",
-    "desc": "Broadcom사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72328",
-    "date": "2026-11-25"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "강북구, 시설물 625개소에 사물주소판 설치로 긴급 대응체계 강화",
-    "desc": "서울 강북구(구청장 정창수)는 긴급상황 발생 시 시설물의 위치를 신속하게 파악할 수 있도록 관내 시설물 470개소에 사물주소판을 추가 설치했다고 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147633",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "HPE 제품 보안 업데이트 권고",
-    "desc": "HPE사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72327",
-    "date": "2026-11-25"
-  },
-  {
-    "tag": "사이버 위협 분석",
-    "title": "KISA 이관 후 첫 BoB 컨퍼런스 성료... “교육·동문 지원 강화”",
-    "desc": "AI가 공격과 방어의 문법을 바꾸는 시대, 현업 보안 인재들이 실전 연구와 고민을 나누기 위해 한자리에 모였다.차세대 보안리더 양성(BoB) 총동문회가 주관한 ‘2026 제12회 BoB 정보보안 컨퍼런스’(BISC 2026)가 지난 28일 서...",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147631",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Splunk 제품 보안 업데이트 권고",
-    "desc": "Splunk사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72326",
-    "date": "2026-11-24"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
-    "desc": "KT스카이라이프에서 외부 해킹으로 인한 일부 고객 개인정보가 유출된 것으로 확인됐다. 회사 측은 현재 정확한 유출 규모 및 사고 경위에 대해서는 조사중이라는 입장이다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147628",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "ConnectWise 제품 보안 업데이트 권고",
-    "desc": "ConnectWise사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72325",
-    "date": "2026-11-24"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "세이퍼존, 발송 후 추적·회수하는 ‘보안메일’ 기능 선보여",
-    "desc": "세이퍼존이 발송 후에도 외부 메일을 통제하는 ‘보안메일’ 기능을 선보였다.세이퍼존은 외부 DRM 방식의 이번 기능을 외부 발송 메일 승인·감사 시스템(Email DLP)에 탑재했다고 30일 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147630",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "BeyondTrust 제품 보안 업데이트 권고",
-    "desc": "BeyondTrust사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72324",
-    "date": "2026-11-24"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "KISA, 불법스팸 방지 정보통신망법 안내서 8차 개정본 발간",
-    "desc": "한국인터넷진흥원(KISA)이 ‘불법스팸 방지를 위한 정보통신망법 안내서’ 제8차 개정본을 30일 발간했다.이번 개정은 지난 10월 1일 시행된 개정 정보통신망법을 배경으로 방송미디어통신위원회와 함께 추진했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147626",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Ascensio System 제품 보안 업데이트 권고",
-    "desc": "AscensiSystem사는 자사 ONLYOFFICE Docs(Document Server) 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72321",
-    "date": "2026-11-23"
   }
 ]
