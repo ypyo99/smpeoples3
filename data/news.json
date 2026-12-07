@@ -1,11 +1,75 @@
 [
   {
-    "tag": "해킹·침해 위협",
-    "title": "계정 하나 뚫린 ‘솔트웨어’… 고객사 AWS 키 유출 가능성",
-    "desc": "공공기관·대학·기업의 클라우드를 운영하는 관리사업자(MSP) 솔트웨어에서 외부 해킹으로 내부 시스템이 침해됐다. 회사는 고객사 아마존웹서비스(AWS) 연동 키(액세스 키) 유출 가능성을 가정해 긴급 점검을 요청했으나, 실제 피해 확산 여부는 확인되지 않았다.",
+    "tag": "보안 이슈",
+    "title": "KISIA, 전국 5개 권역 560개사에 보안 교육... 16개 보안기업 참여",
+    "desc": "한국정보보호산업협회(KISIA, 회장 김진수)는 국내 보안 기업 16개사와 협력해 전국 5개 권역(대구·서울·광주·부산·대전)을 순회하며 기업 정보보호최고책임자(CISO)를 대상으로 및 보안 교육을 제공했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147772",
-    "date": "2026-12-03"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147821",
+    "date": "2026-12-07"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "TeamViewer 제품 보안 업데이트 권고",
+    "desc": "TeamViewer사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302",
+    "date": "2026-12-04"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "“중소중견기업 4개 중 1개 ‘보안 미흡’으로 계약상실”",
+    "desc": "중소중견기업 4개 중 하나가 IT 보안 요구사항을 충족하지 못해 고객사와 계약을 상실하는 불이익을 겪은 것으로 나타났다.7일 카스퍼스키(한국지사장 이효은)는 세계 중소중견기업의 ‘계약관련 보안요구사항 충족 현황 조사’ 결과를 발표했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147820",
+    "date": "2026-12-07"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Veeam 제품 보안 업데이트 권고",
+    "desc": "Veeam사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301",
+    "date": "2026-12-04"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "엔텍디바이스코리아, 제63회 무역의 날 ‘300만불 수출의 탑’ 수상",
+    "desc": "반도체 솔루션 전문기업 엔텍디바이스코리아(대표 김현철)가 제63회 무역의 날을 맞아 ‘300만불 수출의 탑’을 수상했다고 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147819",
+    "date": "2026-12-07"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "IBM 제품 보안 업데이트 권고",
+    "desc": "IBM사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300",
+    "date": "2026-12-04"
+  },
+  {
+    "tag": "취약점 경보",
+    "title": "인증 없이 비밀 정보 관리까지... CISA, 애저 API 관리 결함 악용 경고",
+    "desc": "미국 사이버보안·인프라보안청(CISA)이 마이크로소프트 클라우드 애저의 API 관리(Azure API Management) 서비스 결함 등 3건을 알려진 악용 취약점(KEV) 목록에 4일(현지시각) 추가했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147806",
+    "date": "2026-12-07"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Django 제품 보안 업데이트 권고",
+    "desc": "Djang재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299",
+    "date": "2026-12-04"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "한국산업은행, 퇴직연금·뱅킹 해킹 확인... 고객 정보 13종 유출",
+    "desc": "한국산업은행의 퇴직연금·뱅킹 사이트가 해킹돼 고객의 주민등록번호와 계좌번호 등 핵심 개인신용정보 13개 항목이 유출됐다. 산업은행은 불법접속 IP를 차단하고 피해 고객에게 개별 통지를 마쳤다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147818",
+    "date": "2026-12-07"
   },
   {
     "tag": "보안 패치 권고",
@@ -16,12 +80,12 @@
     "date": "2026-12-03"
   },
   {
-    "tag": "보안 이슈",
-    "title": "“우리만 안전해선 부족” 네이버, 중소 파트너·수탁사 보안 챙긴다",
-    "desc": "개인정보 처리 위탁이 경영관리와 클라우드 전반으로 넓어지면서, 기업 담장 밖 파트너사와 수탁사 보안까지 챙겨야 한다는 현장 해법이 제시됐다.",
+    "tag": "보안 기술 동향",
+    "title": "안랩, ‘2000만불 수출의 탑’·‘특별탑’ 동시 수상",
+    "desc": "인공지능(AI) 보안 플랫폼 기업 안랩(대표 강석균)이 ‘2000만불 수출의 탑’과 ‘특별탑’을 동시에 수상했다. 안랩은 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서 ‘2000만불 수출의 탑’과 ‘ICT 부문 특별탑 서비스...",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147770",
-    "date": "2026-12-03"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147817",
+    "date": "2026-12-07"
   },
   {
     "tag": "보안 패치 권고",
@@ -32,12 +96,12 @@
     "date": "2026-12-02"
   },
   {
-    "tag": "보안 이슈",
-    "title": "개인정보위, 내년 예산 1099억원 확정... 사상 첫 ‘1천억대’",
-    "desc": "개인정보보호위원회가 내년도 예산을 올해보다 370억원(50.7%) 늘린 1099억원으로 확정했다고 3일 밝혔다. 국회 본회의 심사를 거치며 정부안보다 103억원이 추가 증액됐으며, 출범 이후 예산이 1000억원을 돌파한 것은 이번이 처음이다.",
+    "tag": "보안 기술 동향",
+    "title": "포티넷, 미 NSA 권고 맞춰 PQC 8단계 전환 로드맵 공개",
+    "desc": "포티넷이 양자내성암호(PQC) 도입을 검토하는 기업을 위한 8단계 전환 로드맵을 제시했다.포티넷은 칼 윈저 최고정보보호책임자(CISO)가 기업 PQC 전환을 서둘러야 한다는 내용의 권고를 자사 공식 블로그에 공개했다고 7일 밝혔다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147768",
-    "date": "2026-12-03"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147816",
+    "date": "2026-12-07"
   },
   {
     "tag": "보안 패치 권고",
@@ -48,12 +112,12 @@
     "date": "2026-12-02"
   },
   {
-    "tag": "보안 기술 동향",
-    "title": "“AI가 암호체계 깨는 시대”... 양자내성 체계 전환 머리 맞댄 산학연 전문가들",
-    "desc": "내년 정보보호 관련 정부 연구개발 과제 중 양자내성암호(PQC) 체계 전환 관련 과제가 12개 신규 추진된다. 민간 부문을 위한 양자내성암호 전환 가이드라인이 올해 발표된다.",
+    "tag": "해킹·침해 위협",
+    "title": "LG CNS, VDI 환경 해킹 정황... 어떤 업무에 VDI 썼는지 관건",
+    "desc": "LG CNS가 제공하는 가상 데스크톱 인프라(VDI)에 침해 의심 정황이 포착됐다. 추가 피해 확산 방지를 위해 시스템이 차단됐다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147766",
-    "date": "2026-12-03"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147815",
+    "date": "2026-12-07"
   },
   {
     "tag": "보안 패치 권고",
@@ -64,12 +128,12 @@
     "date": "2026-12-02"
   },
   {
-    "tag": "보안 이슈",
-    "title": "“제목 같아도 내용 다르면 등급 상향”... 국정원, ‘N2SF 등급분류 참조 가이드’ 1월 배포",
-    "desc": "같은 업무명이나 파일명의 문서라도 실제 담긴 정보의 성격과 비공개 사안에 따라 보안 등급이 달라질 수 있다. ‘공개’(O) 등급으로 분류하더라도 개인정보가 포함된 데이터는 관련 법령에 따른 가명·익명 처리 요건을 충족해야 외부 제공이 가능하다.",
+    "tag": "해킹·침해 위협",
+    "title": "설정 오류 엮어 순식간에 관리자 권한... FBI, AI 자동화 해킹 경보",
+    "desc": "미국 연방수사국(FBI)이 AI로 해킹 과정을 자동화한 공격을 경고하는 공익 경보(PSA)를 5일(현지시각) 냈다. FBI에 따르면 공격자들은 적어도 10월부터 이런 공격으로 정부와 법집행기관을 비롯해 세계 여러 기반시설 분야의 조직을 노렸다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147765",
-    "date": "2026-12-03"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147805",
+    "date": "2026-12-07"
   },
   {
     "tag": "보안 패치 권고",
@@ -80,12 +144,12 @@
     "date": "2026-12-01"
   },
   {
-    "tag": "보안 기술 동향",
-    "title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
-    "desc": "미국 국가안보국(NSA)이 2일(현지시각) 국가안보시스템(NSS)을 운영하거나 납품하는 기관·업체에 양자내성암호(PQC)로 옮기는 작업을 즉시 서두르라고 권고했다.",
+    "tag": "사이버 위협 분석",
+    "title": "KISA, 민간 PQC 전환 가이드 공개한다... 암호자산 식별부터 지원",
+    "desc": "한국인터넷진흥원(KISA)이 양자컴퓨터 시대 암호 위협에 대비해 민간 기업의 ‘양자내성암호’(PQC) 전환 지원에 속도를 낸다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147740",
-    "date": "2026-12-03"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147802",
+    "date": "2026-12-07"
   },
   {
     "tag": "보안 패치 권고",
@@ -94,69 +158,5 @@
     "source": "KISA 보호나라",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
     "date": "2026-12-01"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "AI·양자컴퓨팅 시대 온다... ‘해결책’ PQC·제로트러스트 대응 전략은?",
-    "desc": "정보보안 전문기업 케이사인, 우티마코, SK쉴더스 등이 한 데 모여 양자컴퓨팅, 제로트러스트(Zero Trust), 에이전틱 AI 등 향후 마주할 기업 보안 과제에 대한 폭넓은 논의를 진행했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147763",
-    "date": "2026-12-03"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "WordPress 플러그인 보안 업데이트 권고",
-    "desc": "WordPress의 WP Rocket 플러그인 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
-    "date": "2026-12-01"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출",
-    "desc": "국내 청첩장 전문기업 바른손카드에서 또다시 개인정보 유출 사고가 발생했다. 신랑과 신부는 물론 양가 혼주의 이름과 연락처, 축의금 계좌번호, 결혼식 일정 및 사진 등이 외부로 유출됐다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147761",
-    "date": "2026-12-03"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Vite 제품 보안 업데이트 권고",
-    "desc": "Vite 개발팀은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
-    "date": "2026-12-01"
-  },
-  {
-    "tag": "취약점 경보",
-    "title": "로그인 없이 SSH로 관리자 권한 탈취... HPE, 네트워크 관리 플랫폼 결함 13건 패치",
-    "desc": "휴렛팩커드엔터프라이즈(HPE)가 네트워크 관리 솔루션 HPE 네트워킹 센트럴 온프레미스의 보안 결함 13건을 고쳤다고 밝혔다. 2.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147742",
-    "date": "2026-12-03"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "SolarWinds 제품 보안 업데이트 권고",
-    "desc": "SolarWinds사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
-    "date": "2026-11-30"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "크랜베리, 국민대와 기술 제휴로 AI 음원분석 장치에 양자보안 접목",
-    "desc": "사운드 AI 전문기업 크랜베리(대표 이은혜)는 지난 12월 1일 국민대학교 이옥연 교수(정보보안연구소장) 연구팀과 AI 음원분석 장치에 양자보안 기술을 적용하기 위한 전략적 업무협약(MOU)을 체결했다고 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147759",
-    "date": "2026-12-03"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Palo Alto Networks 제품 보안 업데이트 권고",
-    "desc": "PalAltNetworks사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72332",
-    "date": "2026-11-27"
   }
 ]
