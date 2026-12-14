@@ -1,11 +1,155 @@
 [
   {
     "tag": "해킹·침해 위협",
-    "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출",
-    "desc": "대법원 판례 검색 서비스가 해킹 당해 공개되지 않은 판례 속 개인정보가 유출됐다. 법원행정처는 “7일 사법정보공개포털 내 판례 검색 시스템 점검 과정에서 비공개 대상 판례 데이터가 정상적이지 않은 우회 경로로 외부에 노출·열람된 사실을 인지했다”고 10일 공지했다.",
+    "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+    "desc": "공급망 관리 기업 엠로의 클라우드 기반 구매 공급망 관리 서비스 ‘엠로클라우드’가 해킹 사고를 당해 협력사 정보가 유출된 정황이 확인됐다14일 소프트웨어 및 보안 업계에 따르면 엠로클라우드 사고로 공급사들 정보가 유출된 정황이 발견되고, 보안...",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147918",
-    "date": "2026-12-10"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147994",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "SolarWinds 제품 보안 업데이트 권고",
+    "desc": "SolarWinds사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "이명수 안랩 A-FRIST팀장 ‘KISA 원장 표창’ 수상... 랜섬웨어-APT 연계 밝혀내",
+    "desc": "안랩 침해사고 대응·위협 인텔리전스 전담 조직 ‘에이-퍼스트’(A-FIRST)팀이 국가·산업 보안 역량 강화에 기여한 공로를 인정받아 한국인터넷진흥원(KISA) 원장 표창을 받았다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147992",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Apache 제품 보안 업데이트 권고",
+    "desc": "Apache 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "[NHN클라우드 해킹] 기아샵·티딜·NHN페이코 ‘해킹 도미노’... 12월14일 현황",
+    "desc": "NHN클라우드 광주 데이터센터에서 시작된 해킹 여파가 자동차, 통신 등 회사로 번지는 모양새다. NHN클라우드는 7일 엔비디아 그래픽 처리 장치(GPU) 취약점을 악용한 공격에 침해사고를 당했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147991",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "KISA 보안공지",
+    "title": "최근 침해사고 급증에 따른 기업 보안점검 권고",
+    "desc": "&nbsp;",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "[인사] 지니언스",
+    "desc": "AI 보안 통합 플랫폼 기업 지니언스(대표 이동범)가 급변하는 AI 보안 패러다임에 선제적으로 대응하고, 기업 외형 성장에 걸맞은 부문별 책임 경영 체계를 확립하기 위해 정기 임원인사를 단행했다고 14일 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147990",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 위협 주의보",
+    "title": "텔레그램 Mini App 악용 계정탈취 피싱 주의 권고",
+    "desc": "○ 최근 업무용 텔레그램 단체방에 \"채팅방이 이전됩니다\" 메시지와 함께 가짜 Mini App을 악용한 계정탈취 피싱 링크가 유포되고 있어 이용자 주의 필요 □ 주요 내용 ○ 사용자가 링크를 누르면 코드 입력 화면이 뜨고, 여기에 텔레그램에서 ...",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324",
+    "date": "2026-12-12"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "엑스게이트, SSL 복호화 특허 2건 출원... “장비 하나로 PQC 통신 환경 대응”",
+    "desc": "네트워크 보안 전문기업 엑스게이트(대표 주갑수)가 엑스게이트가 자사 보안소켓계층(SSL) 복호화 전용 솔루션 ‘엑스게이트 SSL 인사이드’(AXGATE SSL INSIDE) 관련 특허 2건을 출원했다고 14일 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147988",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Citrix 제품 보안 업데이트 권고",
+    "desc": "Citrix사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73323",
+    "date": "2026-12-11"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "[인사] SR타임스",
+    "desc": "△재계(거버넌스)팀 팀장 박종훈",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147989",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Microsoft 제품 보안 업데이트 권고",
+    "desc": "Microsoft사는 자사 Internet Information Services(IIS)에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
+    "date": "2026-12-11"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "넷앤드, 국제 표준 ‘ISO/IEC 27001’ 4년 연속 유지 성공",
+    "desc": "통합 접근제어 및 계정관리(IAM) 솔루션 전문 기업 넷앤드(대표 신호철)가 정보보호 경영시스템(ISO/IEC 27001)을 4년 연속 유지하는 데 성공했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147987",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "GeoServer 제품 보안 업데이트 권고",
+    "desc": "GeoServer 개발팀은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
+    "date": "2026-12-11"
+  },
+  {
+    "tag": "사이버 위협 분석",
+    "title": "AI도 게임에 정신 팔린다?... 게임 활용한 AI 공격 회피 기법 눈길",
+    "desc": "시스템에 침입하려던 AI 에이전트가 게임 하느라 본업을 잊어버렸다?IT 시스템에 게임을 설치하자 침투한 공격용 AI가 게임을 하다 공격 속도를 늦추거나 공격에 실패하는 사례가 나타났다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147986",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Palo Alto Networks 제품 보안 업데이트 권고",
+    "desc": "PalAltNetworks사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319",
+    "date": "2026-12-11"
+  },
+  {
+    "tag": "보안 기술 동향",
+    "title": "포티넷, ‘AWS 리인벤트 2026’서 AI·클라우드 보안 신기능 3종 공개",
+    "desc": "글로벌 보안 기업 포티넷(CEO 켄 지)이 ‘AWS 리인벤트 2026’ 행사에서 AI 애플리케이션 보호와 클라우드 보안 접속을 간소화하는 신규 솔루션 3종을 공개했다고 14일 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147985",
+    "date": "2026-12-14"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "F5 제품 보안 업데이트 권고",
+    "desc": "F5사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73318",
+    "date": "2026-12-11"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "[부고] 윤덕상 굿모닝아이텍 전무 모친상",
+    "desc": "△내용: 윤덕상 굿모닝아이텍 전무 모친상△고인: 故 김영열 님(향년 96세)△빈소: 고려대학교 안암병원장례식장 301호△발인: 12월 16일(수) 06시 30분△장지: 서울추모공원(1차) - 이천호국원(2차)",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147984",
+    "date": "2026-12-14"
   },
   {
     "tag": "보안 패치 권고",
@@ -14,149 +158,5 @@
     "source": "KISA 보호나라",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73317",
     "date": "2026-12-10"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
-    "desc": "롯데쇼핑의 이커머스 플랫폼 롯데ON에서 외부의 비정상적인 시스템 호출과 불법 로그인으로 회원 약 714만명의 개인정보가 유출되는 대규모 침해사고가 발생했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147917",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Adobe 제품 보안 업데이트 권고",
-    "desc": "Adobe사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73316",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "사이버 위협 분석",
-    "title": "정부, 국가 사이버안보 전략 수립... 국가 차원 AI 보안 모델 개발 추진",
-    "desc": "정부가 국가 차원 사이버보안 인공지능(AI) 모델 개발을 추진하는 등 국가 사이버안보 대응 체계 강화에 나선다. 주요 기반 시설에 대한 사이버 보호와 위협 대응 역량을 높이고, 전문인력 및 보안산업 육성에도 투자를 확대할 계획이다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147916",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "MongoDB 제품 보안 업데이트 권고",
-    "desc": "MongoDB사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73315",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "창립 40주년 한국정보시스템감사통제협회, 정기총회 개최... 신임 회장 이성중 박사",
-    "desc": "한국정보시스템감사통제협회(ISACA Korea, 회장 나재훈)는 9일 서울 한국프레스센터에서 ‘창립 40주년 기념행사 및 2026년 정기총회’를 개최했다고 10일 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147915",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Linux 제품 보안 업데이트 권고",
-    "desc": "리눅스 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73314",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
-    "desc": "수백만 이용자의 일상 속 결제와 신원 정보가 한꺼번에 흔들렸다는 점에서 이번 페이코 해킹 사태는 단순한 전산 오류를 넘어선 중대한 안보·금융 위기다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Fortinet 제품 보안 업데이트 권고",
-    "desc": "Fortinet사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73310",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "개인정보위, 중소기업에 유출 예방 기술 지원",
-    "desc": "개인정보 보호에 기술적 어려움을 겪는 기업이나 기관이 개인정보보호위원회의 기술 지원을 받을 수 있게 된다.개인정보위는 10일 정부서울청사에서 개인정보 보호 관련 협단체 및 보안기업들과 개인정보 유출 긴급대응 기술지원 협의회를 개최했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147914",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "TeamViewer 제품 보안 업데이트 권고",
-    "desc": "TeamViewer사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73309",
-    "date": "2026-12-09"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "KISA, 화이트햇스쿨 4기 412명 배출...누적 1444명 양성",
-    "desc": "한국인터넷진흥원(KISA, 원장 이상중)과 과학기술정보통신부는 10일 판교에서 ‘화이트햇스쿨’ 4기 졸업식을 열고 수료생 412명을 배출했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147910",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "MS 12월 보안 위협에 따른 정기 보안 업데이트 권고",
-    "desc": "□ 12월 보안업데이트 개요 (총 14 종) 등급 : 긴급 (Critical) 11 종 , 중요 (Important) 3 종 발표일 : 2026.12.08.(화) 업데이트 내용",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
-    "date": "2026-12-09"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
-    "desc": "초등교사 등 45만명 규모의 개인정보 유출 사고가 난 교육 콘텐츠 기업 아이스크림미디어가 17억원의 과징금을 물게 됐다. 개인정보보호위원회는 전체회의를 열고 기본적 접근통제 조치를 소홀히 해 개인정보 보호법을 위반한 아이스크림미디어에 17억2...",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147911",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Microsoft 제품 보안 업데이트 권고",
-    "desc": "Microsoft사는 자사 .NET Framework에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
-    "date": "2026-12-09"
-  },
-  {
-    "tag": "사이버 위협 분석",
-    "title": "패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 ‘NemesIIS’ 노려",
-    "desc": "마이크로소프트가 8일 정기 보안 업데이트로 고친 ASP.NET 결함 ‘NemesIIS’를 노린 공격 시도가 하루도 안 돼 나타났다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147902",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "SAP 제품 보안 업데이트 권고",
-    "desc": "SAP사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306",
-    "date": "2026-12-09"
-  },
-  {
-    "tag": "취약점 경보",
-    "title": "인증 없이 데이터 읽고 바꿀 수도... SAP, 위험도 만점 결함 2개 등 12월 보안 패치",
-    "desc": "SAP가 최근 12월 정기 보안 업데이트를 내놨다. 신규·갱신 보안 노트는 모두 38건이다. 이 가운데 8건은 최고 등급 결함을 다루고, 2건은 위험도 점수가 만점이다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=147870",
-    "date": "2026-12-10"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Atlassian 제품 보안 업데이트 권고",
-    "desc": "Atlassian사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73305",
-    "date": "2026-12-08"
   }
 ]
