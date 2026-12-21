@@ -1,162 +1,162 @@
 [
   {
-    "tag": "사이버 위협 분석",
-    "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
-    "desc": "호주 대형 슈퍼마켓 울워스가 사이버 공격 여파로 온라인 쇼핑을 새해 전에 재개하지 못한다. 어맨다 바드웰(Amanda Bardwell) 울워스그룹 최고경영자는 16일(현지시각) 고객 안내문에서 이같이 밝히고 안전을 확인한 서비스부터 차례로 다시 열겠다고 했다.",
+    "tag": "보안 기술 동향",
+    "title": "엑스게이트, QKD 연동 양자보안 VPN 실증 성공",
+    "desc": "네트워크 보안 전문기업 엑스게이트(대표 주갑수)는 다양한 양자보안 기술이 결합된 환경에서도 VPN을 정상적으로 연결하고 단말 간 데이터를 송수신하는 시험에 성공했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148060",
-    "date": "2026-12-17"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148126",
+    "date": "2026-12-21"
   },
   {
     "tag": "보안 패치 권고",
-    "title": "Apache Tomcat 제품 보안 업데이트 권고",
-    "desc": "Apache 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "title": "F5 제품 보안 업데이트 권고",
+    "desc": "F5사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
     "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "KISA·현대해상, 부산 지역 중소기업 보안 역량 강화 지원",
-    "desc": "한국인터넷진흥원(KISA)과 현대해상화재보험(현대해상)이 부산 지역 중소기업 보안 역량 강화를 위해 힘을 모은다.KISA와 현대해상은 17일 부산권 중소기업의 사이버보안 역량 강화와 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148055",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Oracle 제품 보안 업데이트 권고",
-    "desc": "Oracle사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329",
-    "date": "2026-12-16"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "​​​​​​​국민 5명 중 1명은 토스 ‘페이스페이’로 결제",
-    "desc": "국민 5명 중 1명이 토스의 얼굴 인식 결제 서비스 ‘페이스페이‘로 결제한다. 17일 토스(운영사 비바리퍼블리카, 대표 이승건)는 얼굴 인식 결제 서비스 ‘페이스페이‘의 누적 가입자가 1000만 명을 넘었다고 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148065",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "취약점 경보",
-    "title": "IIS NET 취약점 보안점검 권고",
-    "desc": "IIS NET 취약점 보안점검 권고 관련 KISA 보호나라 공식 권고문입니다. 취약점 영향 제품군 확인 및 최신 보안 패치 적용을 권고합니다.",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
-    "date": "2026-12-16"
-  },
-  {
-    "tag": "사이버 위협 분석",
-    "title": "로그인 없이 방화벽 최고 권한 내준다... 시스코 VPN 결함, 이미 공격에 악용",
-    "desc": "시스코 방화벽의 가상사설망(VPN) 기능에서 위험도가 가장 높은 등급의 결함이 나왔다. 공격자가 로그인하지 않고도 장비를 통째로 장악할 수 있는 결함이다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148054",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "SolarWinds 제품 보안 업데이트 권고",
-    "desc": "SolarWinds사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
-    "date": "2026-12-14"
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340",
+    "date": "2026-12-21"
   },
   {
     "tag": "보안 기술 동향",
-    "title": "6G·AI·양자 시대 모바일 인터넷 보안 미래 조망... 10주년 맞은 모비섹(MobiSec) 2026",
-    "desc": "6G 통신과 AI, 양자 기술의 물결 속에서 모바일 보안의 미래를 대비하기 위해 글로벌 산학연 전문가들이 모였다. 제10회 모바일인터넷보안 국제학술대회( MobiSec 2026: The 10th KIISC International Confer...",
+    "title": "오마다, 국내 파트너 40명 함께 한 중국 선전 ‘2026 Omada Expert 스터디 트립’ 성료",
+    "desc": "엔터프라이즈 네트워크 솔루션 브랜드 오마다(Omada)가 12월 3일부터 6일까지 중국 선전(Shenzhen)에서 ‘2026 Omada Expert 스터디 트립’을 성공적으로 마무리했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148066",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148116",
+    "date": "2026-12-21"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Ascensio System 제품 보안 업데이트 권고",
+    "desc": "AscensiSystem사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
+    "date": "2026-12-21"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "CTI 업계, 모의해킹 속속 출시 왜?... “노이즈 거른 알맹이 보안”",
+    "desc": "국내 사이버 위협 인텔리전스(CTI) 업계가 속속 ‘모의해킹’ 서비스를 출시하며 CTI와의 연동 시너지 전략을 펼치고 있다. CTI의 정보 수집 능력과, 수집된 정보를 활용하는 모의해킹을 더해 유의미한 실존 위협을 정교하게 가려내 차별력을 더한다는 전략이다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148109",
+    "date": "2026-12-20"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Node.js 제품 보안 업데이트 권고",
+    "desc": "OpenJS 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337",
+    "date": "2026-12-18"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "MS 사장 ‘60일 내 기반시설 교란’ 경고... 미·영·EU 대책 마련 총력전 속 국내 현실은?",
+    "desc": "글로벌 빅테크 핵심 경영진이 막연한 미래 위험이 아닌 ‘60일’이라는 구체적인 시한을 거론하며 핵심 기반시설의 사이버 교란 가능성을 경고하고 나섰다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148118",
+    "date": "2026-12-20"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "SonicWall 제품 보안 업데이트 권고",
+    "desc": "SonicWall사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73336",
+    "date": "2026-12-18"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
+    "desc": "원자력과 수력 발전 등 사업을 하는 공기업 한국수력원자력이 사이버 공격을 당해 직원 1만7000명의 개인정보가 유출됐다.전국 원자력발전소 등 제어망은 외부와 분리돼 있어 별다른 피해가 없다는 설명이다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148117",
+    "date": "2026-12-20"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Fortinet 제품 보안 업데이트 권고",
+    "desc": "Fortinet사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73335",
+    "date": "2026-12-18"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지?",
+    "desc": "웅진씽크빅 일부 서비스에 대한 침해와 개인정보 유출이 일어난 가운데,추가적으로 10개 시스템과 서비스에서도 침해 사실이 확인됐다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148115",
+    "date": "2026-12-20"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "PHP 제품 보안 업데이트 권고",
+    "desc": "The PHP Group은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73334",
+    "date": "2026-12-18"
+  },
+  {
+    "tag": "보안 이슈",
+    "title": "6개월 시간 벌었다... 미국 하원, 해외정보감시법 702조 단기 연장안 가결",
+    "desc": "미국 하원이 16일(현지시각) 해외정보감시법(FISA) 702조를 6개월 연장하는 안을 찬성 333표, 반대 88표로 통과시켰다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148085",
+    "date": "2026-12-20"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "지란지교시큐리티 제품 보안 업데이트 권고",
+    "desc": "지란지교시큐리티사는 자사 제품에서 발생하는 취약점을 해결한 보안 패치 지원 영향을 받는 버전을 사용 중인 사용자는 지란지교시큐리티 기술지원을 통해 최신 보안 패치 적용",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73333",
+    "date": "2026-12-18"
+  },
+  {
+    "tag": "사이버 위협 분석",
+    "title": "금융권, 양자 위협에 공동 대응 나선다... PQC 전환 등 논의",
+    "desc": "금융 당국과 금융 업계가 양자 컴퓨팅 위협에 대응한 보안 강화를 위해 공동으로 나선다. 20일 금융권에 따르면, 금융위원회는 23일 이억원 금융위원장 주재로 금융권과 함께 양자보안 간담회를 개최한다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148114",
+    "date": "2026-12-20"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Trellix 제품 보안 업데이트 권고",
+    "desc": "Trellix사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73332",
+    "date": "2026-12-18"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
+    "desc": "우리나라 대기업들이 겪는 사이버 침해 사고가 최근 폭증하고 있다. 공격 성격도 DDoS 위주에서 시스템 해킹 중심으로 변했다. 20일 국회 과학기술정보방송통신위원회 소속 황정아 더불어민주당 의원이 한국인터넷진흥원(KISA)에서 받은 자료에 따...",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148113",
+    "date": "2026-12-20"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Cisco 제품 보안 업데이트 권고",
+    "desc": "Cisco사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
     "date": "2026-12-17"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+    "desc": "보안·인증 전문기업 한컴위드에서 외부 해킹으로 개인정보 유출 사고가 연이어 발생했다.한컴위드는 “외부의 불법적 접근으로 당사가 보유하고 있던 일부 개인정보가 유출된 사실을 확인했다”며 “고객의 소중한 개인정보를 안전하게 보호하지 못한 점 진심으로 사과드린다”고 밝혔다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148112",
+    "date": "2026-12-19"
   },
   {
     "tag": "보안 패치 권고",
     "title": "Apache 제품 보안 업데이트 권고",
     "desc": "Apache 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
     "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
-    "date": "2026-12-14"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과... 레드팀·디펜스 권한 획득",
-    "desc": "윈스테크넷(대표 김보연)과 자회사 딥포인트가 글로벌 인공지능(AI) 기업 앤트로픽의 사이버보안 검증 프로그램(CVP) 심사를 통과하면서 고성능 AI 활용 기반을 확보했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148063",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
     "date": "2026-12-17"
-  },
-  {
-    "tag": "KISA 보안공지",
-    "title": "최근 침해사고 급증에 따른 기업 보안점검 권고",
-    "desc": "&nbsp;",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325",
-    "date": "2026-12-14"
-  },
-  {
-    "tag": "보안 기술 동향",
-    "title": "990억원 투입... 2029년 국산 양자컴퓨터 내놓는다",
-    "desc": "2029년 국산 양자 컴퓨터 제조를 위한 990억원 규모 민관 프로젝트가 막을 올렸다. 과학기술정보통신부는 17일 서울 반얀트리호텔에서 ‘7대 시드(SEED)’ 양자 산업계 간담회를 열고 ‘국산 양자컴퓨터 그랜드 제조챌린지’ 시행 계획을 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148064",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "보안 위협 주의보",
-    "title": "텔레그램 Mini App 악용 계정탈취 피싱 주의 권고",
-    "desc": "○ 최근 업무용 텔레그램 단체방에 \"채팅방이 이전됩니다\" 메시지와 함께 가짜 Mini App을 악용한 계정탈취 피싱 링크가 유포되고 있어 이용자 주의 필요 □ 주요 내용 ○ 사용자가 링크를 누르면 코드 입력 화면이 뜨고, 여기에 텔레그램에서 ...",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324",
-    "date": "2026-12-12"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "“외부 솔루션 하나로 수십 기업 해킹 도미노”... 2026년 사고 1위 ‘공급망 침해’",
-    "desc": "올해 국내 침해사고에서는 외부 위탁업체 서비스나 솔루션을 통한 공급망 연쇄 피해 유형이 가장 두드러진 것으로 나타났다. API를 악용한 비정상 접근 공격도 기승을 부렸다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148062",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Citrix 제품 보안 업데이트 권고",
-    "desc": "Citrix사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73323",
-    "date": "2026-12-11"
-  },
-  {
-    "tag": "사이버 위협 분석",
-    "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
-    "desc": "미국 법무부가 사이버 공격을 받아 구형 시스템 운영을 중단하고 조사에 들어갔다. 법무부는 16일(현지시각) 성명에서 폐기 절차를 밟던 구형 시스템이 사고의 영향을 받았다고 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148053",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Microsoft 제품 보안 업데이트 권고 (Microsoft IIS, CVE-2026-105519)",
-    "desc": "Microsoft사는 자사 Internet Information Services(IIS)에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고 &nbsp;",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
-    "date": "2026-12-11"
-  },
-  {
-    "tag": "보안 이슈",
-    "title": "보안 SW 개발 전문 인력 양성 과정 ‘S-개발자’ 4기 교육 성료",
-    "desc": "한국정보보호산업협회(KISIA)가 주관하는 보안 소프트웨어(SW) 개발 전문인력 양성과정이 4기째 교육과정을 성공적으로 마무리했다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148061",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "GeoServer 제품 보안 업데이트 권고",
-    "desc": "GeoServer 개발팀은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
-    "date": "2026-12-11"
   }
 ]
