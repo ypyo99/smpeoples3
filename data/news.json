@@ -1,11 +1,43 @@
 [
   {
     "tag": "보안 기술 동향",
-    "title": "엑스게이트, QKD 연동 양자보안 VPN 실증 성공",
-    "desc": "네트워크 보안 전문기업 엑스게이트(대표 주갑수)는 다양한 양자보안 기술이 결합된 환경에서도 VPN을 정상적으로 연결하고 단말 간 데이터를 송수신하는 시험에 성공했다.",
+    "title": "AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축”",
+    "desc": "“올해는 너무나 많은 기술의 발전이 상상하지 못한 속도로 쓰나미처럼 밀려온 한 해였다. 2027년은 보안의 설계 자체를 재편해야 할 시점이다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148126",
-    "date": "2026-12-21"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148208",
+    "date": "2026-12-24"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "VMware 제품 보안 업데이트 권고",
+    "desc": "Broadcom사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
+    "date": "2026-12-22"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
+    "desc": "영국 집권 노동당이 22일(현지시각) 데이터 침해 사고를 확인하고, 일부 당원에게 개인정보를 누군가 열람했을 수 있다고 알렸다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148191",
+    "date": "2026-12-24"
+  },
+  {
+    "tag": "보안 패치 권고",
+    "title": "Keycloak 제품 보안 업데이트 권고",
+    "desc": "Red Hat사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
+    "source": "KISA 보호나라",
+    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
+    "date": "2026-12-22"
+  },
+  {
+    "tag": "해킹·침해 위협",
+    "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출",
+    "desc": "인공지능(AI) 학습 플랫폼 콴다(QANDA)를 운영하는 에듀테크 스타트업 메스프레소에서 12만명 이상의 개인정보 유출 사고가 발생했다.",
+    "source": "보안뉴스",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148230",
+    "date": "2026-12-24"
   },
   {
     "tag": "보안 패치 권고",
@@ -17,11 +49,11 @@
   },
   {
     "tag": "보안 기술 동향",
-    "title": "오마다, 국내 파트너 40명 함께 한 중국 선전 ‘2026 Omada Expert 스터디 트립’ 성료",
-    "desc": "엔터프라이즈 네트워크 솔루션 브랜드 오마다(Omada)가 12월 3일부터 6일까지 중국 선전(Shenzhen)에서 ‘2026 Omada Expert 스터디 트립’을 성공적으로 마무리했다.",
+    "title": "제조 플랫폼과 정보보호의 만남... KISIA-KAMPA, 제조보안 생태계 조성 협력",
+    "desc": "한국정보보호산업협회(KISIA, 회장 김진수)는 한국자율제조플랫폼협회(KAMPA, 회장 이상호)와 제조산업의 보안 강화 및 제조보안 솔루션 개발·보급확산을 위한 업무협약(MOU)을 체결했다고 24일 밝혔다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148116",
-    "date": "2026-12-21"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148228",
+    "date": "2026-12-24"
   },
   {
     "tag": "보안 패치 권고",
@@ -32,12 +64,12 @@
     "date": "2026-12-21"
   },
   {
-    "tag": "해킹·침해 위협",
-    "title": "CTI 업계, 모의해킹 속속 출시 왜?... “노이즈 거른 알맹이 보안”",
-    "desc": "국내 사이버 위협 인텔리전스(CTI) 업계가 속속 ‘모의해킹’ 서비스를 출시하며 CTI와의 연동 시너지 전략을 펼치고 있다. CTI의 정보 수집 능력과, 수집된 정보를 활용하는 모의해킹을 더해 유의미한 실존 위협을 정교하게 가려내 차별력을 더한다는 전략이다.",
+    "tag": "사이버 위협 분석",
+    "title": "이름은 ‘OO페이’… 실체는 2300억원 불법 도박 자금 세탁",
+    "desc": "대포통장을 불법 도박 사이트에 공급하고 입출금 금액에서 수수료를 받아 15억원의 수익을 올린 범죄 조직이 덜미를 잡혔다. 경기남부경찰청은 2300억원대 불법 도박 자금을 세탁한 범죄 조직 ‘OO페이’ 조직원 6명을 검거했다고 24일 밝혔다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148109",
-    "date": "2026-12-20"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148229",
+    "date": "2026-12-24"
   },
   {
     "tag": "보안 패치 권고",
@@ -48,12 +80,12 @@
     "date": "2026-12-18"
   },
   {
-    "tag": "보안 이슈",
-    "title": "MS 사장 ‘60일 내 기반시설 교란’ 경고... 미·영·EU 대책 마련 총력전 속 국내 현실은?",
-    "desc": "글로벌 빅테크 핵심 경영진이 막연한 미래 위험이 아닌 ‘60일’이라는 구체적인 시한을 거론하며 핵심 기반시설의 사이버 교란 가능성을 경고하고 나섰다.",
+    "tag": "해킹·침해 위협",
+    "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출",
+    "desc": "금융 업계에 연쇄 해킹 비상이 걸린 가운데, 이번에는 은행연합회 내부 시스템이 뚫리며 대규모 개인정보 유출 사태가 벌어졌다.24일 은행연합회에 따르면, 최근 대출모집인 조회 시스템이 외부 공격을 받아 대출모집인 약 5만9000명의 개인정보가 빠져나간 것으로 파악됐다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148118",
-    "date": "2026-12-20"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148227",
+    "date": "2026-12-24"
   },
   {
     "tag": "보안 패치 권고",
@@ -65,11 +97,11 @@
   },
   {
     "tag": "해킹·침해 위협",
-    "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
-    "desc": "원자력과 수력 발전 등 사업을 하는 공기업 한국수력원자력이 사이버 공격을 당해 직원 1만7000명의 개인정보가 유출됐다.전국 원자력발전소 등 제어망은 외부와 분리돼 있어 별다른 피해가 없다는 설명이다.",
+    "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
+    "desc": "온라인 동영상 서비스(OTT) 플랫폼 왓챠에서 694명의 개인정보 유출 사고가 발생했다.왓챠는 23일 공지사항을 내고 “21일 외부 공격으로 회원 694명이 보낸 개별구매 선물하기 정보와 회원 1명의 계정 정보가 유출됐다”고 밝혔다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148117",
-    "date": "2026-12-20"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148226",
+    "date": "2026-12-24"
   },
   {
     "tag": "보안 패치 권고",
@@ -80,12 +112,12 @@
     "date": "2026-12-18"
   },
   {
-    "tag": "해킹·침해 위협",
-    "title": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지?",
-    "desc": "웅진씽크빅 일부 서비스에 대한 침해와 개인정보 유출이 일어난 가운데,추가적으로 10개 시스템과 서비스에서도 침해 사실이 확인됐다.",
+    "tag": "보안 이슈",
+    "title": "시큐아이, ‘노사문화 유공’ 국무총리 표창 영예",
+    "desc": "시큐아이가 노사 상생협력과 차별없는 근무 환경 구축 등 상생의 노사문화 조성 공로로 국무총리 표창을 받았다.시큐아이는 24일 ‘2026년도 노사문화 유공 정부포상 수여식’에서 국무총리 표창을 수상했다고 발표했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148115",
-    "date": "2026-12-20"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148225",
+    "date": "2026-12-24"
   },
   {
     "tag": "보안 패치 권고",
@@ -96,12 +128,12 @@
     "date": "2026-12-18"
   },
   {
-    "tag": "보안 이슈",
-    "title": "6개월 시간 벌었다... 미국 하원, 해외정보감시법 702조 단기 연장안 가결",
-    "desc": "미국 하원이 16일(현지시각) 해외정보감시법(FISA) 702조를 6개월 연장하는 안을 찬성 333표, 반대 88표로 통과시켰다.",
+    "tag": "해킹·침해 위협",
+    "title": "API 권한 인증 미흡... 델인터내셔널 6억3400만원 과징금",
+    "desc": "1만6420명의 개인정보 유출이 발생한 델인터내셔널에 6억3400만원의 과징금이 부과됐다. 개인정보보호위원회(개인정보위)는 23일 제25회 전체회의를 거쳐 개인정보보호 법규를 위반한 델인터내셔널에 과징금 6억3400만원과 함께 공표 명령 부과를 의결했다고 밝혔다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148085",
-    "date": "2026-12-20"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148224",
+    "date": "2026-12-24"
   },
   {
     "tag": "보안 패치 권고",
@@ -112,12 +144,12 @@
     "date": "2026-12-18"
   },
   {
-    "tag": "사이버 위협 분석",
-    "title": "금융권, 양자 위협에 공동 대응 나선다... PQC 전환 등 논의",
-    "desc": "금융 당국과 금융 업계가 양자 컴퓨팅 위협에 대응한 보안 강화를 위해 공동으로 나선다. 20일 금융권에 따르면, 금융위원회는 23일 이억원 금융위원장 주재로 금융권과 함께 양자보안 간담회를 개최한다.",
+    "tag": "보안 기술 동향",
+    "title": "하이크비전, 데이터센터 화재 예방 위한 AI 열화상 솔루션 발표",
+    "desc": "글로벌 AIoT 제품 및 솔루션 전문기업 하이크비전(Hikvision, 한국지사장 타이)이 데이터센터 화재 예방을 위한 AI 기반 열화상 카메라 및 통합 모니터링 솔루션을 발표했다.",
     "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148114",
-    "date": "2026-12-20"
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148220",
+    "date": "2026-12-24"
   },
   {
     "tag": "보안 패치 권고",
@@ -126,37 +158,5 @@
     "source": "KISA 보호나라",
     "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73332",
     "date": "2026-12-18"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
-    "desc": "우리나라 대기업들이 겪는 사이버 침해 사고가 최근 폭증하고 있다. 공격 성격도 DDoS 위주에서 시스템 해킹 중심으로 변했다. 20일 국회 과학기술정보방송통신위원회 소속 황정아 더불어민주당 의원이 한국인터넷진흥원(KISA)에서 받은 자료에 따...",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148113",
-    "date": "2026-12-20"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Cisco 제품 보안 업데이트 권고",
-    "desc": "Cisco사는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
-    "date": "2026-12-17"
-  },
-  {
-    "tag": "해킹·침해 위협",
-    "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
-    "desc": "보안·인증 전문기업 한컴위드에서 외부 해킹으로 개인정보 유출 사고가 연이어 발생했다.한컴위드는 “외부의 불법적 접근으로 당사가 보유하고 있던 일부 개인정보가 유출된 사실을 확인했다”며 “고객의 소중한 개인정보를 안전하게 보호하지 못한 점 진심으로 사과드린다”고 밝혔다.",
-    "source": "보안뉴스",
-    "url": "https://www.boannews.com/news/articleView.html?idxno=148112",
-    "date": "2026-12-19"
-  },
-  {
-    "tag": "보안 패치 권고",
-    "title": "Apache 제품 보안 업데이트 권고",
-    "desc": "Apache 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-    "source": "KISA 보호나라",
-    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
-    "date": "2026-12-17"
   }
 ]
